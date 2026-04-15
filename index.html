@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom | Discover the World</title>
+    <meta name="description"
+        content="Explore the best travel destinations, tips, and breathtaking views with TravelBloom.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-plane-departure"></i> TravelBloom
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#destinations" class="nav-link">Destinations</a></li>
+                    <li class="nav-item"><a href="#tips" class="nav-link">Travel Tips</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="btn btn-primary nav-signin-btn" id="navSignInBtn">
+                    <i class="fa-solid fa-user"></i> Sign In
+                </button>
+                <div class="user-profile-badge" id="userProfileBadge" style="display:none;">
+                    <div class="user-avatar" id="userAvatar"></div>
+                    <span class="user-display-name" id="userDisplayName"></span>
+                    <button class="btn-logout" id="logoutBtn" title="Sign Out"><i
+                            class="fa-solid fa-right-from-bracket"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Discover the World with TravelBloom</h1>
+            <p class="hero-subtitle">Explore the best travel destinations, tips, and breathtaking views.</p>
+            <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+        </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section id="destinations" class="destinations section">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <div class="grid-container">
+                <!-- Bali -->
+                <div class="card dest-card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80"
+                            alt="Bali, Indonesia" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Feel the vibe of tropical beaches, vibrant culture, and lush green rice terraces.</p>
+                        <a href="#" class="btn btn-outline">View More</a>
+                    </div>
+                </div>
+                <!-- Paris -->
+                <div class="card dest-card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80"
+                            alt="Paris, France" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Paris, France</h3>
+                        <p>The city of love awaits. Marvel at the Eiffel Tower, stroll along the Seine, and taste
+                            exquisite French cuisine.</p>
+                        <a href="#" class="btn btn-outline">View More</a>
+                    </div>
+                </div>
+                <!-- Santorini -->
+                <div class="card dest-card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80"
+                            alt="Santorini, Greece" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Santorini, Greece</h3>
+                        <p>Discover the breathtaking sunsets and iconic blue-domed churches perched on the volcanic
+                            cliffs.</p>
+                        <a href="#" class="btn btn-outline">View More</a>
+                    </div>
+                </div>
+                <!-- Dubai -->
+                <div class="card dest-card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80"
+                            alt="Dubai, UAE" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Dubai, UAE</h3>
+                        <p>Experience the luxury of Dubai with its futuristic skyline, magnificent shopping malls, and
+                            desert safaris.</p>
+                        <a href="#" class="btn btn-outline">View More</a>
+                    </div>
+                </div>
+                <!-- Tokyo -->
+                <div class="card dest-card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80"
+                            alt="Tokyo, Japan" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tokyo, Japan</h3>
+                        <p>A mesmerizing blend of neon-lit modern technology and deeply rooted traditional culture.</p>
+                        <a href="#" class="btn btn-outline">View More</a>
+                    </div>
+                </div>
+                <!-- Switzerland Alps -->
+                <div class="card dest-card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=800&q=80"
+                            alt="Switzerland Alps" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Switzerland Alps</h3>
+                        <p>Breathe in the fresh mountain air, ski down pristine slopes, and enjoy the magical alpine
+                            villages.</p>
+                        <a href="#" class="btn btn-outline">View More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Tips Section -->
+    <section id="tips" class="tips section bg-light">
+        <div class="container">
+            <h2 class="section-title">Travel Tips</h2>
+            <div class="tips-grid">
+                <div class="tip-card hover-lift">
+                    <div class="tip-icon"><i class="fa-solid fa-suitcase-rolling"></i></div>
+                    <h3>Pack light and smart</h3>
+                    <p>Bring versatile clothing and essentials to avoid heavy luggage, keeping travel stress-free.</p>
+                </div>
+                <div class="tip-card hover-lift">
+                    <div class="tip-icon"><i class="fa-solid fa-passport"></i></div>
+                    <h3>Carry important documents</h3>
+                    <p>Always keep a physical or digital copy of your passport, visa, and travel insurance.</p>
+                </div>
+                <div class="tip-card hover-lift">
+                    <div class="tip-icon"><i class="fa-solid fa-hands-praying"></i></div>
+                    <h3>Respect local culture</h3>
+                    <p>Learn a few words in the local language and research customs to blend in gracefully.</p>
+                </div>
+                <div class="tip-card hover-lift">
+                    <div class="tip-icon"><i class="fa-regular fa-calendar-check"></i></div>
+                    <h3>Plan your itinerary</h3>
+                    <p>Outline your must-see spots, but keep a flexible schedule for unexpected adventures.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Photo Gallery -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            <!-- category filters -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="tropical">Tropical</button>
+                <button class="filter-btn" data-filter="city">City</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="tropical">
+                    <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=800&q=80"
+                        alt="Beautiful Beach" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="city">
+                    <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80"
+                        alt="City Sunset" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+                        alt="Mountain View" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="city">
+                    <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80"
+                        alt="Night City" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="tropical">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                        alt="Palm Trees" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80"
+                        alt="Pine Forest" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lightbox -->
+        <div id="lightbox" class="lightbox">
+            <span class="close-lightbox">&times;</span>
+            <img class="lightbox-content" id="lightbox-img">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section bg-light">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title text-left">About TravelBloom</h2>
+                    <p>TravelBloom helps travelers discover amazing destinations, explore travel inspiration, and get
+                        helpful tips to make every journey memorable.</p>
+                    <p>Our mission is to help Gen-Z and modern travelers find breathtaking views while promoting safe,
+                        smart, and culturally respectful tourism. Join our community and let's explore this beautiful
+                        world together!</p>
+                </div>
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80"
+                        alt="About TravelBloom" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Reach out to us for any travel inquiries or tips. We'd love to hear from you!</p>
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>123 Global Way, Explore City</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>hello@travelbloom.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+1 234 567 8900</span>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Your Message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                    <div id="form-message" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="#" class="logo"><i class="fa-solid fa-plane-departure"></i> TravelBloom</a>
+                <p>Explore the beauty of the world.</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelBloom – Explore the beauty of the world.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" title="Go to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- ==================== AUTH MODAL ==================== -->
+    <div class="auth-overlay" id="authOverlay"></div>
+    <div class="auth-modal" id="authModal">
+        <button class="auth-close" id="authClose"><i class="fa-solid fa-xmark"></i></button>
+        <div class="auth-tabs">
+            <button class="auth-tab active" data-tab="login">Sign In</button>
+            <button class="auth-tab" data-tab="signup">Sign Up</button>
+        </div>
+
+        <!-- Login Form -->
+        <form class="auth-form" id="loginForm">
+            <h3 class="auth-title">Welcome Back 👋</h3>
+            <p class="auth-subtitle">Sign in to personalize your travel experience</p>
+            <div class="auth-form-group">
+                <label for="loginEmail"><i class="fa-solid fa-envelope"></i> Email</label>
+                <input type="email" id="loginEmail" placeholder="you@example.com" required>
+            </div>
+            <div class="auth-form-group">
+                <label for="loginPassword"><i class="fa-solid fa-lock"></i> Password</label>
+                <input type="password" id="loginPassword" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn btn-primary auth-submit-btn">Sign In <i
+                    class="fa-solid fa-arrow-right"></i></button>
+            <div class="auth-message" id="loginMessage"></div>
+        </form>
+
+        <!-- Signup Form -->
+        <form class="auth-form" id="signupForm" style="display:none;">
+            <h3 class="auth-title">Join TravelBloom ✈️</h3>
+            <p class="auth-subtitle">Create an account to unlock personalized recommendations</p>
+            <div class="auth-form-group">
+                <label for="signupName"><i class="fa-solid fa-user"></i> Full Name</label>
+                <input type="text" id="signupName" placeholder="John Doe" required>
+            </div>
+            <div class="auth-form-group">
+                <label for="signupEmail"><i class="fa-solid fa-envelope"></i> Email</label>
+                <input type="email" id="signupEmail" placeholder="you@example.com" required>
+            </div>
+            <div class="auth-form-group">
+                <label for="signupPassword"><i class="fa-solid fa-lock"></i> Password</label>
+                <input type="password" id="signupPassword" placeholder="Min 6 characters" required minlength="6">
+            </div>
+            <button type="submit" class="btn btn-primary auth-submit-btn">Create Account <i
+                    class="fa-solid fa-arrow-right"></i></button>
+            <div class="auth-message" id="signupMessage"></div>
+        </form>
+    </div>
+
+    <!-- ==================== CHATBASE CHATBOT ==================== -->
+    <script>
+        (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "-TyF1-FKwLzOcERxK39fS"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
